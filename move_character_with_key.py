@@ -1,5 +1,5 @@
 from pico2d import *
-
+#완료 ~~
 WIDTH, HEIGHT = 800, 600
 open_canvas(WIDTH, HEIGHT)
 
@@ -13,7 +13,7 @@ frame =0
 face_left=False
 
 def handle_input():
-    global running, dir,dx,dy,face_left
+    global running,dx,dy,face_left
     for e in get_events():
         if e.type == SDL_QUIT:
             running = False
